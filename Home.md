@@ -148,7 +148,7 @@ Custom objects will be created in Analysis Service as follow:
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
-![Complete_Flow](https://github.com/CAST-Extend/com.castsoftware.labs.controlm/blob/main/Job_Schedule.JPG)
+![Complete_Flow](https://github.com/CAST-Extend/com.castsoftware.labs.esp.scheduler/blob/main/Complete_Flow.JPG)
 
 
 <a name="rules"></a>
