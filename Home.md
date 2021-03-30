@@ -85,7 +85,7 @@ N/A
 
 Create manually a **single Analysis Unit** for all the languages and select the **root** of source code in **Deploy folder**.  
 CAST-MS screen-shot:   
-![CMS AU](https://github.com/CAST-Extend/com.castsoftware.labs.controlm/blob/main/Capture.JPG)
+![CMS AU](https://github.com/CAST-Extend/com.castsoftware.labs.esp.scheduler/blob/main/AU_Content.JPG)
 
 <a name="analysis"></a>
 ## Analysis processing
