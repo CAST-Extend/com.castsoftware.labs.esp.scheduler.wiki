@@ -77,7 +77,7 @@ Once registered, this extension is integrated into a manual process of a Univers
 
 | Source Type         | Required Extension|  Mandatory/Optional |  
 | ------------------- | ----------------- |  ------------------ |
-| ESP Fils    | *.ESP|                     | 
+| ESP Files    | *.ESP|                     | 
 
 <a name="preprocessing "></a>
 ## Preprocessing  
@@ -85,7 +85,7 @@ N/A
 
 Create manually a **single Analysis Unit** for all the languages and select the **root** of source code in **Deploy folder**.  
 CAST-MS screen-shot:   
-![CMS AU](https://github.com/CAST-Extend/com.castsoftware.labs.esp.scheduler/blob/main/AU_Content.JPG)
+![CMS AU](https://github.com/CAST-Extend/com.castsoftware.labs.esp.scheduler/blob/main/AU_selection.JPG)
 
 <a name="analysis"></a>
 ## Analysis processing
@@ -107,7 +107,7 @@ As for any analysis, the following checks must be performed in order to ensure c
 
 * Check Analysis Unit content
   * Check at least that the **AU content** has a reasonable number of Control-M objects, in line with the source code delivered.    
-![AU content](https://github.com/CAST-Extend/com.castsoftware.labs.controlm/blob/main/AU_Content.JPG) 
+![AU content](https://github.com/CAST-Extend/com.castsoftware.labs.esp.scheduler/blob/main/AU_Content.JPG) 
 
 
 - Use **UA Assistant** tool, Preview feature to test interactively a few source files (preprocessed ones).
