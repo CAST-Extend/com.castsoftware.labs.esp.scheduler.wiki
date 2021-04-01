@@ -163,9 +163,12 @@ None
 
 <a name="limitations"></a>
 Possible enhancements:
-link between ESPJOB to JCL job.
+NA
 
 <a name="rn"></a>
 # Release Notes
 ## Version 1.0.0
 Initial version created by Labs Community.
+## Version 1.0.1
+link between ESPJOB to JCL job.
+Link between ESP DSN Trigger dataset to JCL Dataset.
