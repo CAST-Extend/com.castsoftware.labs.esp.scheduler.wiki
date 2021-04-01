@@ -121,12 +121,12 @@ Custom objects will be created in Analysis Service as follow:
 ## List of custom objects
 | ID          | Custom object type    | 
 | ------------|----------------------|
-|4200006|ESPJob|
-|4200007|ESPDefinitionfile|
-|4200008|ApplicationID|
-|4200010|Callto_ESPJob|
-|4200011|ESPDSNTrigger|
-|4200012|Callto_ESPDSNTrig|
+|4200006|ESP Job|
+|4200007|ESP Definition File|
+|4200008|ESP Application ID|
+|4200010|Call to Intermediate Unresolved ESP Job|
+|4200011|ESP DATASET Trigger|
+|4200012|Call to Intermediate Unresolved ESP Dataset Trigger|
 
 
 
