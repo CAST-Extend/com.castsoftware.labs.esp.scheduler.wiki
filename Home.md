@@ -172,3 +172,5 @@ Initial version created by Labs Community.
 ## Version 1.0.1
 link between ESPJOB to JCL job.
 Link between ESP DSN Trigger dataset to JCL Dataset.
+## Version 1.0.2
+Fixed Minor bug.
