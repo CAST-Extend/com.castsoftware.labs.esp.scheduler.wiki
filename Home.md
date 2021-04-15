@@ -106,12 +106,9 @@ As for any analysis, the following checks must be performed in order to ensure c
 
 
 * Check Analysis Unit content
-  * Check at least that the **AU content** has a reasonable number of Control-M objects, in line with the source code delivered.    
+  * Check at least that the **AU content** has a reasonable number of ESP Scheduler objects, in line with the source code delivered.    
 ![AU content](https://github.com/CAST-Extend/com.castsoftware.labs.esp.scheduler/blob/main/AU_Content.JPG) 
 
-
-- Use **UA Assistant** tool, Preview feature to test interactively a few source files (preprocessed ones).
-- Adapt the LanguagePattern.xml's regexp if needed.   
 
 <a name="expect"></a>
 # What results can you expect?
