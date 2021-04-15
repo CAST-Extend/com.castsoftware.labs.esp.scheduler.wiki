@@ -176,5 +176,5 @@ Link between ESP DSN Trigger dataset to JCL Dataset.
 Fixed Minor bug.
 ## Version 1.0.3
 Updated Pre processor
-## Version 1.0.4
-Fixed minor bug in the pre-processor script
+## Version 1.0.5
+Deleted logging statements
