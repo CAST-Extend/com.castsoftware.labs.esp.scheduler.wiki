@@ -177,3 +177,5 @@ Updated Pre processor
 Deleted logging statements
 ## Version 1.0.6
 Fixed performance issue
+## Version 1.0.7
+Fixed false links issue
