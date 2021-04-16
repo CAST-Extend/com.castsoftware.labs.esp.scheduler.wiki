@@ -175,3 +175,5 @@ Fixed Minor bug.
 Updated Pre processor
 ## Version 1.0.5
 Deleted logging statements
+## Version 1.0.6
+Fixed performance issue
