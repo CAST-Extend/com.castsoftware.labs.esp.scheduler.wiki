@@ -184,3 +184,5 @@ Deleted logging statements
 Fixed performance issue
 ## Version 1.0.7
 Fixed false links issue
+## Version 1.0.8
+Fixed performance issue seen in very large application by initializing few list fields before the start of every file processing.
