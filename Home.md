@@ -188,3 +188,5 @@ Fixed false links issue
 Fixed performance issue seen in very large application by initializing few list fields before the start of every file processing.
 ## Version 1.0.9
 Link is created between ESP scheduler definition file and ESP JOB.
+## Version 1.0.10
+Intermediate ESP objects are deleted and escalated links to callees are created.
