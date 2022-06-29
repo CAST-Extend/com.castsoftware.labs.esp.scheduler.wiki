@@ -190,3 +190,5 @@ Fixed performance issue seen in very large application by initializing few list 
 Link is created between ESP scheduler definition file and ESP JOB.
 ## Version 1.0.10
 Intermediate ESP objects are deleted and escalated links to callees are created.
+## Version 1.0.11
+Fixed issue with update knowledge base tool
