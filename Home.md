@@ -39,7 +39,7 @@ Callto_ESPDSNTrig
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your  application use CA ESP Workload scheduler. This extension creates Schedule and Job object. Use case of the extension is for Imaging. Has no impact on TCC.  
+When your  application use CA ESP Workload scheduler. This extension creates Schedule and Job object. Use case of the extension is for Imaging. 
 
 <a name="usecases"></a>
 ## Use cases
@@ -52,7 +52,7 @@ This extension provides the following support:
 
 | Knowledge Discovery | FP count  | Sizing | Quality |
 |:-------------------:|:---------:|:------:|:-------:|
-| ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)| 
+| ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)| 
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
@@ -192,3 +192,7 @@ Link is created between ESP scheduler definition file and ESP JOB.
 Intermediate ESP objects are deleted and escalated links to callees are created.
 ## Version 1.0.11
 Fixed issue with update knowledge base tool
+## Version 1.0.12
+1. ESP Job is set as Transaction Entry Point
+2. Call to Intermediate ESP job with no outgoing links are set as end point
+3. Call to Intermediate Dataset Trigger with no outgoing links are set as end point
