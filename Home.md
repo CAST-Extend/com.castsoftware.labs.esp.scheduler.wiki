@@ -196,3 +196,8 @@ Fixed issue with update knowledge base tool
 1. ESP Job is set as Transaction Entry Point
 2. Call to Intermediate ESP job with no outgoing links are set as end point
 3. Call to Intermediate Dataset Trigger with no outgoing links are set as end point
+
+## Version 1.0.13
+1. created match link for pattern 
+JOB N0820TTX.%ESP 
+2. support RELEASE command without ADD
