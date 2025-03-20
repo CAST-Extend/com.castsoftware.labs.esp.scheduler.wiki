@@ -201,3 +201,6 @@ Fixed issue with update knowledge base tool
 1. created match link for pattern 
 JOB N0820TTX.%ESP 
 2. support RELEASE command without ADD
+
+## Version 1.0.14
+Added Linux compatability
