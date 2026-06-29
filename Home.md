@@ -204,3 +204,6 @@ JOB N0820TTX.%ESP
 
 ## Version 1.0.14
 Added Linux compatability
+
+## Version 1.0.15
+fixed guid issue
