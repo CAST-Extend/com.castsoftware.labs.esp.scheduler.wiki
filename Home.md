@@ -207,3 +207,7 @@ Added Linux compatability
 
 ## Version 1.0.15
 fixed guid issue
+
+
+## Version 1.0.16
+fixed dataset pattern issue
